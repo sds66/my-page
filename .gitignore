@@ -1,0 +1,15 @@
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VSCode 本地配置
+.vscode/
+*.code-workspace
+
+# 密钥与临时文件
+.env
+*.key
+*.pem
+*.tmp
+*.log
